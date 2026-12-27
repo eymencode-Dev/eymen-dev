@@ -1,118 +1,122 @@
-&#x20;\<div align="center">
+![EYMEN DEV](https://capsule-render.vercel.app/api?type=rect&color=0:080D18,50:142B52,100:2563EB&height=200&section=header&text=EYMEN%20DEV&fontSize=62&fontColor=FFFFFF&fontAlignY=38&desc=YAZILIM%20GEL%C4%B0%C5%9ET%C4%B0RME%20%7C%20YARATICILIK%20%7C%20YEN%C4%B0L%C4%B0K%C3%87%C4%B0L%C4%B0K&descAlignY=62&descSize=15)
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:080D18,50:142B52,100:2563EB&height=190&section=header&text=EYMEN%20DEV&fontSize=58&fontColor=FFFFFF&fontAlignY=40&desc=SOFTWARE%20DEVELOPMENT%20%7C%20CREATIVITY%20%7C%20INNOVATION&descAlignY=68&descSize=13](https://capsule-render.vercel.app/api?type=rect\&color=0:080D18,50:142B52,100:2563EB\&height=190\&section=header\&text=EYMEN%20DEV\&fontSize=58\&fontColor=FFFFFF\&fontAlignY=40\&desc=SOFTWARE%20DEVELOPMENT%20%7C%20CREATIVITY%20%7C%20INNOVATION\&descAlignY=68\&descSize=13)" width="100%" alt="EYMEN DEV Banner" />
+<div align="center">
 
-# Merhaba, ben Eymen! 👋
+### Merhaba, ben Eymen! 👋
 
-### Fikirleri koda, hayalleri gerçek projelere dönüştürüyorum.
+**Yazılım Geliştirici | Teknoloji Meraklısı | Sürekli Öğrenen**
 
-Yazılım geliştirmeye tutkuyla yaklaşıyor, sürekli öğrenerek kendimi geliştiriyorum.
+*Fikirleri kodlarla gerçeğe dönüştürüyorum.*
 
-\<p>
-&#x20; \<a href="[https://github.com/eymen-dev](https://github.com/eymen-dev)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-eymen--dev-161B22?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-eymen--dev-161B22?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://eymen-dev.com](https://eymen-dev.com)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-EYMEN%20DEV-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-EYMEN%20DEV-2563EB?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+[![Portfolyo](https://img.shields.io/badge/PORTFOLYO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://eymen-dev.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/eymen-dev)
 
-\</div>
+</div>
 
 ---
 
 ## 👨‍💻 Hakkımda
 
-Ben Eymen. Yazılım dünyasında kendimi geliştirmeye, fikirlerimi çalışan projelere dönüştürmeye ve her yeni projede daha fazlasını öğrenmeye odaklanıyorum.
+Ben Eymen. Uygulamalar geliştirmeye, yeni teknolojiler keşfetmeye ve kendimi sürekli geliştirmeye ilgi duyan bir yazılım geliştiricisiyim.
 
-Özellikle masaüstü uygulamaları, web teknolojileri ve mobil uygulama geliştirme alanlarıyla ilgileniyorum.
-
-- 💻 C# ve .NET ekosisteminde uygulamalar geliştiriyorum.
-- 🖥️ WPF ile masaüstü uygulamaları ve kullanıcı arayüzleri tasarlıyorum.
-- 🌐 Astro, JavaScript, HTML ve CSS ile web geliştirmeyle ilgileniyorum.
-- 📱 Dart ve mobil uygulama geliştirme alanında kendimi ilerletmeyi hedefliyorum.
-- 🤖 Yapay zekâ araçlarından geliştirme süreçlerinde yararlanıyor, aynı zamanda kullandığım teknolojilerin mantığını öğrenmeye önem veriyorum.
-- 🚀 Yeni teknolojiler keşfetmeyi, farklı çözümler üretmeyi ve sınırlarımı zorlamayı seviyorum.
+- 💻 C# ve .NET ile masaüstü uygulamaları geliştiriyorum.
+- 🖥️ WPF ile modern kullanıcı arayüzleri tasarlıyorum.
+- 🌐 Astro ve JavaScript ile web geliştirme üzerine çalışıyorum.
+- 📱 Dart ve mobil uygulama geliştirme alanında ilerliyorum.
+- 🤖 Yapay zekâ destekli yazılım geliştirme araçlarını keşfediyorum.
+- 🚀 Temiz, sürdürülebilir ve kullanışlı yazılımlar üretmeyi hedefliyorum.
 
 ---
 
-## ⚙️ Teknolojiler
+## 🛠️ Kullandığım Teknolojiler
 
-**Geliştirdiğim ve üzerinde çalıştığım teknolojiler**
+**Masaüstü Uygulama Geliştirme**
 
-\<p>   \<img src="[https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge\&logo=csharp\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/WPF-0078D4?style=for-the-badge&logo=windows&logoColor=white](https://img.shields.io/badge/WPF-0078D4?style=for-the-badge\&logo=windows\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)" /> \</p>
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![WPF](https://img.shields.io/badge/WPF-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-\<p>   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge\&logo=astro\&logoColor=white)" /> \</p>
+**Web Geliştirme**
 
-\<p>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
 
-**Öğrenmek ve geliştirmek istediğim alanlar**
+**Araçlar ve Öğrenme Alanları**
 
-\<p>   \<img src="[https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge\&logo=dart\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Mobile%20Development-0F172A?style=for-the-badge&logo=android&logoColor=3DDC84](https://img.shields.io/badge/Mobile%20Development-0F172A?style=for-the-badge\&logo=android\&logoColor=3DDC84)" />   \<img src="[https://img.shields.io/badge/AI%20Assisted%20Development-172554?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/AI%20Assisted%20Development-172554?style=for-the-badge\&logo=openai\&logoColor=white)" /> \</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
 ---
 
 ## 🚀 Öne Çıkan Projeler
 
-### 01. SOLGER — Akıllı Yönetim Sistemi
+### 01 — SOLGER | Akıllı Yönetim Sistemi
 
-Stok takibi ve satış yönetimini tek bir platformda birleştirmeyi amaçlayan masaüstü uygulaması.
+Stok takibi ve satış yönetimini tek bir uygulamada birleştirmeyi amaçlayan masaüstü yazılımı.
 
 - Ürün ve stok yönetimi
-- Satış ve müşteri kayıtları
-- Kritik stok takibi
+- Müşteri ve satış kayıtları
+- Kritik stok uyarıları
 - Raporlama ve yönetim ekranları
-- Katmanlı mimari ve MVVM yaklaşımı
+- MVVM ve katmanlı mimari
 
-**Teknolojiler:** C# · WPF · .NET 10 · SQLite · MVVM
+`C#` `WPF` `.NET 10` `SQLite` `MVVM`
 
-### 02. EYMEN DEV — Kişisel Portfolyo
+### 02 — EYMEN DEV | Kişisel Portfolyo
 
-Çalışmalarımı, yeteneklerimi, projelerimi ve yazılım geliştirme yolculuğumu sergilemek amacıyla hazırladığım kişisel web sitesi.
+Projelerimi, yeteneklerimi ve yazılım geliştirme yolculuğumu sergilediğim kişisel web sitesi.
 
-- Kişisel tanıtım ve CV
-- Proje portfolyosu
-- Teknolojiler ve yetenekler
-- İletişim alanı
-- Modern ve duyarlı arayüz
+`Astro` `JavaScript` `HTML5` `CSS3`
 
-**Teknolojiler:** Astro · JavaScript · HTML5 · CSS3
+🌐 **[Portfolyomu Ziyaret Et](https://eymen-dev.com)**
 
-**Hedef adres:** [eymen-dev.com](https://eymen-dev.com)
+---
+
+## 📊 GitHub İstatistiklerim
+
+<div align="center">
+
+![GitHub İstatistikleri](https://github-readme-stats.vercel.app/api?username=eymen-dev&show_icons=true&hide_border=true&bg_color=080D18&title_color=60A5FA&icon_color=3B82F6&text_color=CBD5E1&rank_icon=github&locale=tr)
+
+![En Çok Kullandığım Diller](https://github-readme-stats.vercel.app/api/top-langs/?username=eymen-dev&layout=compact&hide_border=true&bg_color=080D18&title_color=60A5FA&text_color=CBD5E1)
+
+![GitHub Seri İstatistikleri](https://streak-stats.demolab.com?user=eymen-dev&theme=transparent&hide_border=true&background=080D18&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA)
+
+</div>
+
+---
+
+## 📈 Geliştirme Etkinliklerim
+
+[![Etkinlik Grafiği](https://github-readme-activity-graph.vercel.app/graph?username=eymen-dev&bg_color=080D18&color=60A5FA&line=3B82F6&point=FFFFFF&area=true&hide_border=true)](https://github.com/eymen-dev)
 
 ---
 
 ## 🎯 Hedeflerim
 
-- C# ve .NET alanında daha ileri seviyeye ulaşmak.
-- Modern yazılım geliştirme mimarilerini öğrenmek.
-- Mobil uygulama geliştirme konusunda deneyim kazanmak.
-- Yapay zekâ destekli geliştirme süreçlerini daha iyi anlamak.
-- Kullanıcı deneyimine önem veren, kaliteli ve sürdürülebilir yazılımlar üretmek.
-- Açık kaynak dünyasında daha aktif olmak.
+- C# ve .NET ekosisteminde ileri seviyeye ulaşmak.
+- Modern yazılım mimarilerini öğrenmek.
+- Mobil uygulama geliştirme deneyimi kazanmak.
+- Açık kaynak projelere katkıda bulunmak.
+- Yapay zekâ destekli geliştirme süreçlerinde ilerlemek.
+- Gerçek problemlere çözüm üreten yazılımlar geliştirmek.
 
 ---
 
-## 🤝 Birlikte Geliştirelim
+<div align="center">
 
-Yazılım geliştirme yolculuğunda kendimden daha deneyimli geliştiricilerden öğrenmeye, yapıcı geri bildirimler almaya ve birlikte yeni projeler üretmeye açığım.
+### Birlikte daha iyisini geliştirelim! 🚀
 
-Her projeyi yeni bir öğrenme fırsatı olarak görüyorum.
+**Sürekli öğren. Sürekli üret. Sürekli geliş.**
 
-\<div align="center">
+[![Portfolyomu Keşfet](https://img.shields.io/badge/PORTFOLYOMU_KEŞFET-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://eymen-dev.com)
 
-### Bir fikir, doğru yaklaşımla gerçeğe dönüşebilir.
+![Alt Banner](https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:142B52,100:080D18&height=120&section=footer)
 
-**Let's build something meaningful. 🚀**
+<sub>© 2026 EYMEN DEV · Tutkuyla tasarlandı.</sub>
 
-\<p>
-&#x20; \<a href="[https://github.com/eymen-dev](https://github.com/eymen-dev)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow%20My%20Journey-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20My%20Journey-2563EB?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:142B52,100:080D18&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2563EB,50:142B52,100:080D18\&height=110\&section=footer)" width="100%" alt="EYMEN DEV Footer" />
-
-\<sub>© 2026 EYMEN DEV · Sürekli öğren, sürekli geliştir.\</sub>
-
-\</div>
+</div>
