@@ -80,9 +80,9 @@ Projelerimi, yeteneklerimi ve yazılım geliştirme yolculuğumu sergilediğim k
 
 <div align="center">
 
-![GitHub İstatistikleri](https://github-readme-stats.vercel.app/api?username=eymen-dev&show_icons=true&hide_border=true&bg_color=080D18&title_color=60A5FA&icon_color=3B82F6&text_color=CBD5E1&rank_icon=github&locale=tr)
 
-![En Çok Kullandığım Diller](https://github-readme-stats.vercel.app/api/top-langs/?username=eymen-dev&layout=compact&hide_border=true&bg_color=080D18&title_color=60A5FA&text_color=CBD5E1)
+
+
 
 ![GitHub Seri İstatistikleri](https://streak-stats.demolab.com?user=eymen-dev&theme=transparent&hide_border=true&background=080D18&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA)
 
