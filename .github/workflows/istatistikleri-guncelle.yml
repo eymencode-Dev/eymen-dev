@@ -1,0 +1,42 @@
+
+name: GitHub İstatistiklerini Güncelle
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v6
+
+      - name: İstatistik kartını oluştur
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=eymen-dev&show_icons=true&hide_border=true&bg_color=080D18&title_color=60A5FA&icon_color=3B82F6&text_color=CBD5E1
+          path: profile/istatistikler.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Kullanılan dilleri göster
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=eymen-dev&layout=compact&langs_count=8&hide_border=true&bg_color=080D18&title_color=60A5FA&text_color=CBD5E1
+          path: profile/diller.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Değişiklikleri kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git commit -m "İstatistikleri güncelle" || exit 0
+          git push
