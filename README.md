@@ -12,13 +12,27 @@ Masaüstü uygulamalar, modern web arayüzleri ve sürdürülebilir yazılım ç
 - MVVM ve katmanlı mimari prensiplerini benimseyerek temiz kod yazıyorum.
 - Yeni teknolojileri öğrenmeye ve gerçek sorunlara üretken çözümler geliştirmeye odaklanıyorum.
 
-## Teknolojiler
+## Kullandığım Teknolojiler
 
-```text
-Desktop   C#  ·  .NET  ·  WPF  ·  SQLite
-Web       Astro  ·  HTML  ·  CSS  ·  JavaScript
-Araçlar   Git  ·  GitHub  ·  Dart
-```
+**Masaüstü Uygulama Geliştirme**
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![WPF](https://img.shields.io/badge/WPF-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+**Web Geliştirme**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
+
+**Araçlar ve Öğrenme Alanları**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
 ## Öne Çıkan Proje
 
