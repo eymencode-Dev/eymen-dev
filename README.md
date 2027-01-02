@@ -17,6 +17,7 @@
 
 ## 👨‍💻 Hakkımda
 
+ben Eymen. Uygulamalar geliştirmeye, yeni teknolojiler keşfetmeye ve kendimi sürekli geliştirmeye ilgi duyan bir yazılım geliştiricisiyim.
 
 
 - 💻 C# ve .NET ile masaüstü uygulamaları geliştiriyorum.
